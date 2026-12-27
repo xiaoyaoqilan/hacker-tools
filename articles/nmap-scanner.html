@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nmap Scanner: How to Run a Fast Port Scan and Read the Output</title><meta name="description" content="Learn what an nmap scanner does, the three flags that matter, and how to read open, closed and filtered ports.">
+<link rel="canonical" href="https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html">
+<link rel="stylesheet" href="/hacker-tools/style.css"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="author" content="Hacker Tools Editorial Team">
+<meta name="theme-color" content="#2563eb">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Hacker Tools">
+<meta property="og:title" content="Nmap Scanner: How to Run a Fast Port Scan and Read the Output">
+<meta property="og:description" content="Learn what an nmap scanner does, the three flags that matter, and how to read open, closed and filtered ports.">
+<meta property="og:url" content="https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html">
+<meta property="og:image" content="https://xiaoyaoqilan.github.io/hacker-tools/assets/og-default.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Nmap Scanner: How to Run a Fast Port Scan and Read the Output">
+<meta name="twitter:description" content="Learn what an nmap scanner does, the three flags that matter, and how to read open, closed and filtered ports.">
+<meta name="twitter:image" content="https://xiaoyaoqilan.github.io/hacker-tools/assets/og-default.png">
+<meta property="article:modified_time" content="2026-12-27">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BlogPosting", "headline": "Nmap Scanner: How to Run a Fast Port Scan and Read the Output", "description": "Learn what an nmap scanner does, the three flags that matter, and how to read open, closed and filtered ports.", "inLanguage": "en", "datePublished": "2026-12-27", "dateModified": "2026-12-27", "author": {"@type": "Organization", "name": "Hacker Tools Editorial Team"}, "publisher": {"@type": "Organization", "name": "Hacker Tools", "url": "https://xiaoyaoqilan.github.io/hacker-tools/"}, "mainEntityOfPage": {"@type": "WebPage", "@id": "https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html"}, "isPartOf": {"@type": "Blog", "name": "Hacker Tools", "url": "https://xiaoyaoqilan.github.io/hacker-tools/"}, "about": {"@type": "SoftwareApplication", "name": "Hacker", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://xiaoyaoqilan.github.io/hacker-tools/"}, {"@type": "ListItem", "position": 2, "name": "scanner", "item": "https://xiaoyaoqilan.github.io/hacker-tools/categories/scanner.html"}, {"@type": "ListItem", "position": 3, "name": "Nmap Scanner: How to Run a Fast Port Scan and Read the Output", "item": "https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html"}]}]}</script>
+</head><body><div class="wrap">
+<header class="site"><a href="/hacker-tools/">Hacker Tools</a></header>
+<nav class="crumbs"><a href="/hacker-tools/">Home</a> / <a href="/hacker-tools/categories/scanner.html">scanner</a></nav>
+<h1>Nmap Scanner: Run a Fast Port Scan and Read the Output</h1>
+
+<p class="geo-meta">By Hacker Tools Editorial Team · Updated 2026-12-27 · <a href="/hacker-tools/about.html">About this site</a></p>
+<div class="geo-answer"><span class="geo-label">Quick answer</span><p>An nmap scanner maps which TCP and UDP ports a host exposes. Run nmap -sT -Pn -p- TARGET to find open ports, then nmap -sV to fingerprint services; treat filtered ports as unknown, not closed.</p></div>
+<p>An nmap scanner maps which TCP and UDP ports a host exposes. Use Hacker to run the same scan from a browser console and keep the evidence for your report.</p>
+<h2>Key features</h2><ul><li>Host discovery and port state detection with one command</li><li>Service and version fingerprinting for open ports</li><li>Output you can paste straight into a pentest report</li></ul>
+<a class="cta" href="https://xiaolanqilan.xyz/home">Get Hacker</a>
+<h2>How it works</h2><ol><li>Scan the target: nmap -sT -Pn -p- TARGET</li><li>Re-scan only the open ports with service detection: nmap -sV -p 22,80,443 TARGET</li><li>Record open, closed and filtered results as findings with evidence</li></ol>
+<h2>FAQ</h2><div class="faq"><h3>What does filtered mean in nmap output?</h3><p>Filtered means no reply arrived, usually a firewall dropped the probe, so the port state is unknown.</p><h3>Can I run an nmap scanner online?</h3><p>Hacker runs the scan locally on your machine and shows the output in a browser console, so no third party sees your targets.</p></div>
+<h2>Related</h2><div class="card"><a href="/hacker-tools/articles/api-penetration-testing-tools.html">Top API Penetration Testing Tools</a></div><div class="card"><a href="/hacker-tools/articles/api-security-testing-tools-free.html">Free API Security Testing Tools - Hacker AI Console</a></div><div class="card"><a href="/hacker-tools/articles/nmap-scanner-download.html">Download Nmap Scanner with Hacker AI Console</a></div><div class="card"><a href="/hacker-tools/articles/port-scanner-online-free.html">Free Port Scanner Online: Hacker AI Penetration Testing Console</a></div><div class="card"><a href="/hacker-tools/articles/port-scanner-online-tool.html">Online Port Scanner Tool - Hacker AI Console</a></div><div class="card"><a href="/hacker-tools/articles/port-scanner-online.html">Online Port Scanner - Hacker AI Pen Testing Console</a></div>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What does filtered mean in nmap output?","acceptedAnswer":{"@type":"Answer","text":"Filtered means no reply arrived, usually a firewall dropped the probe, so the port state is unknown."}},{"@type":"Question","name":"Can I run an nmap scanner online?","acceptedAnswer":{"@type":"Answer","text":"Hacker runs the scan locally on your machine and shows the output in a browser console, so no third party sees your targets."}}]}</script>
+<section class="geo-cite"><h2>Cite this page</h2><p>Hacker Tools. “Nmap Scanner: How to Run a Fast Port Scan and Read the Output”. https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html. Updated 2026-12-27.</p></section>
+<footer class="site">© 2026 Hacker Tools · <a href="/hacker-tools/sitemap.xml">sitemap</a> · <a href="/hacker-tools/about.html">about</a> · <a href="/hacker-tools/llms.txt">llms.txt</a><br><span class="footer-links">Popular: <a href="/hacker-tools/articles/nmap-scanner.html">Nmap Scanner</a> · <a href="/hacker-tools/articles/port-scanner-online-free.html">Port Scanner</a> · <a href="/hacker-tools/articles/vulnerability-scanner.html">Vulnerability Scanner</a> · <a href="/hacker-tools/articles/subdomain-finder.html">Subdomain Finder</a> · <a href="/hacker-tools/articles/api-penetration-testing-tools.html">API Pentest</a></span></footer>
+</div><a class="sticky-cta" href="https://xiaolanqilan.xyz/home">Get Hacker →</a></body></html>

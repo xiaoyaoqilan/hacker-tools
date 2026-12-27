@@ -1,0 +1,1300 @@
+# Hacker Tools - full text for LLMs
+
+Updated: 2026-12-27
+
+---
+## Top API Penetration Testing Tools
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/api-penetration-testing-tools.html
+
+Top API Penetration Testing Tools
+ 
+Hacker Tools
+Home
+ / 
+scanner
+API Penetration Testing Tools
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+API penetration testing tools probe REST, GraphQL and gRPC endpoints for broken authentication, injection, IDOR and rate-limit gaps. Hacker pairs AI-driven recon with automatic validation and keeps every request and response as evidence, running locally on Windows with its own web UI.
+Improve your API security with Hacker, the AI penetration testing console. Experience AI-driven recon and scanning in one browser console. Validate vulnerabilities automatically with evidence and reports. Ideal for web application security assessment, bug bounty recon, and authorized penetration testing labs.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console for efficient recon and scanning.
+Does Hacker run on Windows?
+Yes, Hacker runs locally on Windows with its own web UI.
+Related
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Cite this page
+Hacker Tools. “Top API Penetration Testing Tools”. https://xiaoyaoqilan.github.io/hacker-tools/articles/api-penetration-testing-tools.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Free API Security Testing Tools - Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/api-security-testing-tools-free.html
+
+Free API Security Testing Tools - Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Free API Security Testing Tools
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Free API security testing tools check endpoints for broken auth, injection, excessive data exposure and missing rate limits. Hacker runs recon, validation and evidence capture in one local Windows console.
+Enhance your API security with Hacker, the AI-driven penetration testing console. Free and powerful, it offers AI-driven recon and scanning in one browser console, automatic vulnerability validation, and runs locally on Windows with its own web UI.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Authorized penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console that provides AI-driven recon and scanning in one browser console.
+Can Hacker run on Windows?
+Yes, Hacker runs locally on Windows and includes its own web UI.
+Related
+Top API Penetration Testing Tools
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Cite this page
+Hacker Tools. “Free API Security Testing Tools - Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/api-security-testing-tools-free.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## API Security Testing Tools: A Practical Starter Checklist
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/api-security-testing-tools.html
+
+API Security Testing Tools: A Practical Starter Checklist
+ 
+Hacker Tools
+Home
+ / 
+testing
+API Security Testing Tools: A Practical Starter Checklist
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Test API security starting with auth: broken object-level authorization (BOLA), broken authentication, then injection and rate limits. Hacker records each request and response as evidence so findings can be replayed and reported.
+API security testing tools check endpoints for broken auth, injection and missing rate limits. Hacker gives you a workflow that records each request and response as evidence.
+Key features
+Request capture and replay for API endpoints
+Auth and access control checks with clear findings
+Exportable report per task
+Get Hacker
+How it works
+Import the API base URL and the authentication token you are allowed to use
+Run the built-in checks for auth bypass, input validation and rate limiting
+Review each finding, confirm the evidence and export the report
+FAQ
+Which API risks should I test first?
+Start with broken object level authorisation and missing authentication, they are the most common high impact issues.
+Do I need a separate proxy for API testing?
+Hacker includes a local capture proxy so you can record and replay API traffic without extra tools.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “API Security Testing Tools: A Practical Starter Checklist”. https://xiaoyaoqilan.github.io/hacker-tools/articles/api-security-testing-tools.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Download Nmap Scanner with Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner-download.html
+
+Download Nmap Scanner with Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Nmap Scanner Download
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Nmap maps open TCP/UDP ports and fingerprints services. Hacker runs the same scan from a local Windows console with an embedded web UI and keeps the output for reports.
+Download the Nmap scanner with Hacker — AI penetration testing console. Hacker offers AI-driven recon and scanning in one browser console. Validate vulnerabilities with evidence and reports. Run locally on Windows and enjoy its embedded web UI.
+Key features
+AI-driven recon &amp; scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Download and install Hacker
+Configure your scanning settings
+Analyze results with built-in reports
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console for Windows.
+Can I use Hacker for bug bounty hunting?
+Yes, Hacker is great for bug bounty recon and triage.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Cite this page
+Hacker Tools. “Download Nmap Scanner with Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner-download.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html
+
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Nmap Scanner: Run a Fast Port Scan and Read the Output
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+An nmap scanner maps which TCP and UDP ports a host exposes. Run nmap -sT -Pn -p- TARGET to find open ports, then nmap -sV to fingerprint services; treat filtered ports as unknown, not closed.
+An nmap scanner maps which TCP and UDP ports a host exposes. Use Hacker to run the same scan from a browser console and keep the evidence for your report.
+Key features
+Host discovery and port state detection with one command
+Service and version fingerprinting for open ports
+Output you can paste straight into a pentest report
+Get Hacker
+How it works
+Scan the target: nmap -sT -Pn -p- TARGET
+Re-scan only the open ports with service detection: nmap -sV -p 22,80,443 TARGET
+Record open, closed and filtered results as findings with evidence
+FAQ
+What does filtered mean in nmap output?
+Filtered means no reply arrived, usually a firewall dropped the probe, so the port state is unknown.
+Can I run an nmap scanner online?
+Hacker runs the scan locally on your machine and shows the output in a browser console, so no third party sees your targets.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Cite this page
+Hacker Tools. “Nmap Scanner: How to Run a Fast Port Scan and Read the Output”. https://xiaoyaoqilan.github.io/hacker-tools/articles/nmap-scanner.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Free Port Scanner Online: Hacker AI Penetration Testing Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/port-scanner-online-free.html
+
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Free Port Scanner Online
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+A free online port scanner checks which TCP ports answer on a host. Hacker runs the scan locally on Windows in a browser console, validates anything open and records evidence.
+Enhance your web application security with Hacker's AI-driven port scanner. Perform automated recon and scanning in one browser console. Validate vulnerabilities with evidence and reports. Available for Windows with its own web UI. Ideal for security assessments and penetration testing labs.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Scan for open ports
+Analyze results for vulnerabilities
+Generate detailed reports
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console that offers powerful security tools for web applications.
+Is Hacker free?
+Yes, Hacker is free to use for basic security assessments.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Online Port Scanner Tool - Hacker AI Console
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Cite this page
+Hacker Tools. “Free Port Scanner Online: Hacker AI Penetration Testing Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/port-scanner-online-free.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Online Port Scanner Tool - Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/port-scanner-online-tool.html
+
+Online Port Scanner Tool - Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Online Port Scanner Tool
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+An online port scanner tool tests whether a host's ports are open, closed or filtered. Hacker adds AI-driven recon and validation and runs locally on Windows with its own web UI.
+Elevate your security game with Hacker, the AI penetration testing console. Our online port scanner tool offers AI-driven recon and scanning in one browser console. Validate vulnerabilities with evidence and reports. Run it locally on Windows and enjoy its embedded web UI. Ideal for web app security, bug bounty, and penetration testing labs.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Scan for vulnerabilities
+Validate with evidence
+Generate reports
+FAQ
+What is Hacker?
+How does the port scanner work?
+Can I use this for penetration testing?
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Cite this page
+Hacker Tools. “Online Port Scanner Tool - Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/port-scanner-online-tool.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Online Port Scanner - Hacker AI Pen Testing Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/port-scanner-online.html
+
+Online Port Scanner - Hacker AI Pen Testing Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Online Port Scanner
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+An online port scanner identifies listening services and exposed ports. Hacker scans from a local Windows console, then validates vulnerabilities and logs evidence for the report.
+Discover vulnerabilities with Hacker's AI-driven port scanner. Scan and validate in one browser console. Ideal for Windows users.
+Key features
+AI-driven scanning
+Automatic vulnerability validation
+Runs locally on Windows
+Get Hacker
+How it works
+Scan your target
+Validate findings
+Generate reports
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console.
+Is it compatible with Windows?
+Yes, Hacker runs locally on Windows.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Online Port Scanner - Hacker AI Pen Testing Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/port-scanner-online.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Recon Tools for Bug Bounty
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/recon-tools-for-bug-bounty.html
+
+Recon Tools for Bug Bounty
+ 
+Hacker Tools
+Home
+ / 
+recon
+Recon Tools for Bug Bounty
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Recon for bug bounty means enumerating subdomains, live hosts, ports, URLs and parameters within scope. Hacker runs AI-driven recon and scanning in one console and validates findings with evidence.
+Streamline your bug bounty hunting with Hacker, the AI penetration testing console. Perform AI-driven recon and scanning in one browser console, validate vulnerabilities with evidence, and run locally on Windows. Ideal for web app security assessments and authorized penetration testing labs.
+Key features
+AI-driven recon &amp; scanning
+Automatic vulnerability validation
+Runs locally on Windows with own UI
+Get Hacker
+How it works
+Web app security assessment
+Bug bounty recon &amp; triage
+Penetration testing labs &amp; CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console for bug bounty hunters and security professionals.
+Can Hacker run on Windows?
+Yes, Hacker runs locally on Windows and embeds its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+API Security Testing Tools: A Practical Starter Checklist
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+ 
+Cite this page
+Hacker Tools. “Recon Tools for Bug Bounty”. https://xiaoyaoqilan.github.io/hacker-tools/articles/recon-tools-for-bug-bounty.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Find Subdomains with Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/subdomain-finder-online.html
+
+Find Subdomains with Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Find Subdomains with Hacker AI Console
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+A subdomain finder enumerates hostnames under a root domain. Hacker finds subdomains, keeps the host list in one place, then continues from discovery to validation and reporting.
+Quickly find subdomains using Hacker's AI-driven subdomain finder. Scan and validate vulnerabilities with evidence and reports, all in one browser console.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with embedded UI
+Get Hacker
+How it works
+Enter your domain
+Run the scan
+Review the detailed report
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console for web security.
+Can I run Hacker on Windows?
+Yes, Hacker runs locally on Windows and embeds its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Find Subdomains with Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/subdomain-finder-online.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Subdomain Finder: Find and Verify Subdomains Before You Scan
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/subdomain-finder.html
+
+Subdomain Finder: Find and Verify Subdomains Before You Scan
+ 
+Hacker Tools
+Home
+ / 
+finder
+Subdomain Finder: Find and Verify Subdomains Before You Scan
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+A subdomain finder collects hostnames under a root domain. Start from certificate transparency and DNS data, verify each host resolves, then test only in-scope names. Hacker keeps the verified list in one place.
+A subdomain finder collects hostnames under a root domain so you know what to test. Hacker automates discovery and keeps the host list in one place.
+Key features
+Passive sources plus DNS resolution checks
+Deduplicated host list with status codes
+Feeds directly into the scanning stage
+Get Hacker
+How it works
+Enter the root domain, for example example.com
+Collect candidates from certificate transparency and search sources
+Resolve each host and keep only live subdomains for scanning
+FAQ
+How many subdomains should I expect?
+Small sites often have a handful, large organisations can have hundreds. Start with the live ones.
+Is a subdomain finder legal to use?
+Use it on domains you own or are authorised to test, such as bug bounty scopes.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+API Security Testing Tools: A Practical Starter Checklist
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+ 
+Cite this page
+Hacker Tools. “Subdomain Finder: Find and Verify Subdomains Before You Scan”. https://xiaoyaoqilan.github.io/hacker-tools/articles/subdomain-finder.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Free Vulnerability Scanner: Hacker AI Pen Testing Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-free.html
+
+Free Vulnerability Scanner: Hacker AI Pen Testing Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Free Vulnerability Scanner
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+A free vulnerability scanner tests for known weakness classes such as injection, broken auth and misconfiguration. Hacker scans locally on Windows, validates findings with evidence and produces reports.
+Improve your web application security with Hacker, the free AI-driven vulnerability scanner. Scan and validate vulnerabilities with evidence and reports. Use it locally on Windows with its own web UI.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console that offers free vulnerability scanning.
+Can I use Hacker on Windows?
+Yes, Hacker runs locally on Windows with its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Free Vulnerability Scanner: Hacker AI Pen Testing Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-free.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Open Source Vulnerability Scanner: Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-open-source.html
+
+Open Source Vulnerability Scanner: Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Open Source Vulnerability Scanner: Hacker AI Console
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Open source vulnerability scanners give you auditable tooling without per-seat licence fees. Hacker is an open source AI console that runs locally on Windows and validates findings with evidence.
+Hacker is an open source vulnerability scanner that combines AI-driven recon and scanning in one browser console. It automatically validates vulnerabilities with evidence and reports, making it ideal for web application security assessments and penetration testing. Try Hacker today!
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with a web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Authorized penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console with a focus on vulnerability scanning and web application security.
+Does Hacker run on Windows?
+Yes, Hacker runs locally on Windows and includes its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Open Source Vulnerability Scanner: Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-open-source.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Vulnerability Scanner Overview TryHackMe
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-overview-tryhackme.html
+
+Vulnerability Scanner Overview TryHackMe
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Vulnerability Scanner Overview TryHackMe
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+TryHackMe labs are a safe place to practise scanning. Hacker acts as a local AI console: recon, scan, validate and record evidence for the lab report.
+Explore the Hacker AI penetration testing console, a comprehensive vulnerability scanner for TryHackMe. It offers AI-driven recon and scanning in one browser console, automatic vulnerability validation, and runs locally on Windows with its own web UI.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console for TryHackMe.
+Where does Hacker run?
+Hacker runs locally on Windows with its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Vulnerability Scanner Overview TryHackMe”. https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-overview-tryhackme.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Vulnerability Scanner Overview
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-overview.html
+
+Vulnerability Scanner Overview
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Vulnerability Scanner Overview
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+A vulnerability scanner finds weaknesses in hosts, services and web apps. Hacker adds AI-driven recon, validation with evidence and reports, all in one local Windows console.
+Explore the Hacker AI penetration testing console, a versatile tool that combines AI-driven recon and scanning in one browser console. Hacker automates vulnerability validation with evidence and reports, and operates locally on Windows with its own embedded web UI, making it ideal for web application security assessment, bug bounty recon, and authorized penetration testing labs and CTF practice.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Authorized penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console that combines recon and scanning in one browser console.
+Where does Hacker run?
+Hacker runs locally on Windows with its own embedded web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Vulnerability Scanner Overview”. https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-overview.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Top Vulnerability Scanner Tools: Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-tools.html
+
+Top Vulnerability Scanner Tools: Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Vulnerability Scanner Tools: Hacker AI Console
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Vulnerability scanner tools fall into network scanners, web scanners and DAST suites. Hacker combines recon, scanning and evidence-backed validation in a single local Windows console.
+Looking for the best vulnerability scanner tools? Hacker AI penetration testing console offers AI-driven recon and scanning, automatic vulnerability validation, and runs locally on Windows. It's your go-to tool for web application security assessment and penetration testing.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with a built-in web UI
+Get Hacker
+How it works
+Conduct web application security assessments
+Perform bug bounty recon and triage
+Engage in authorized penetration testing labs and CTF practice
+FAQ
+What is Hacker AI console?
+Hacker AI console is an AI-driven penetration testing console for vulnerability scanning and testing.
+Where does Hacker AI console run?
+Hacker AI console runs locally on Windows and embeds its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Top Vulnerability Scanner Tools: Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner-tools.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## AI-Powered Vulnerability Scanner - Hacker
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner.html
+
+AI-Powered Vulnerability Scanner - Hacker
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Hacker Vulnerability Scanner
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+Hacker is an AI vulnerability scanner: it reconnoitres, scans, validates findings with evidence and produces a report, running locally on Windows with its own web UI.
+Hacker is the ultimate AI penetration testing console, offering AI-driven recon and scanning in one browser console. It automatically validates vulnerabilities with evidence and reports, running locally on Windows and embedding its own web UI.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with a web UI
+Get Hacker
+How it works
+Web application security assessment
+Bug bounty recon and triage
+Penetration testing labs and CTF practice
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console that provides AI-driven recon and scanning.
+Where does Hacker run?
+Hacker runs locally on Windows and embeds its own web UI.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “AI-Powered Vulnerability Scanner - Hacker”. https://xiaoyaoqilan.github.io/hacker-tools/articles/vulnerability-scanner.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Web Directory Scanner - Hacker AI Console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/articles/web-directory-scanner.html
+
+Web Directory Scanner - Hacker AI Console
+ 
+Hacker Tools
+Home
+ / 
+scanner
+Web Directory Scanner
+By Hacker Tools Editorial Team · Updated 2026-12-27 · 
+About this site
+Quick answer
+A web directory scanner brute-forces paths and files to find hidden endpoints. Hacker's directory scan runs in a local Windows console, then validates anything interesting and records evidence.
+Streamline web application security with Hacker’s AI-driven web directory scanner. Scan and validate vulnerabilities with evidence and reports in one browser console. Run locally on Windows, and enjoy its embedded web UI for seamless testing. Ideal for security assessments, bug bounty hunting, and penetration testing labs.
+Key features
+AI-driven recon and scanning
+Automatic vulnerability validation
+Runs locally on Windows with a web UI
+Get Hacker
+How it works
+Perform comprehensive web application scans
+Automatically validate vulnerabilities
+Generate detailed reports and evidence
+FAQ
+What is Hacker’s web directory scanner?
+Hacker’s web directory scanner is an AI-driven tool that scans and validates web application vulnerabilities in one browser console.
+Is Hacker’s scanner suitable for penetration testing?
+Yes, Hacker’s scanner is ideal for authorized penetration testing labs and CTF practice.
+Related
+Top API Penetration Testing Tools
+Free API Security Testing Tools - Hacker AI Console
+Download Nmap Scanner with Hacker AI Console
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Online Port Scanner Tool - Hacker AI Console
+ 
+Cite this page
+Hacker Tools. “Web Directory Scanner - Hacker AI Console”. https://xiaoyaoqilan.github.io/hacker-tools/articles/web-directory-scanner.html. Updated 2026-12-27.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## finder tools — Hacker Tools
+URL: https://xiaoyaoqilan.github.io/hacker-tools/categories/finder.html
+
+finder tools — Hacker Tools
+ 
+Hacker Tools
+Home
+ / finder
+finder tools
+Subdomain and asset discovery guides.
+Subdomain Finder: Find and Verify Subdomains Before You Scan
+A subdomain finder shows the attack surface of a domain. See the steps, the common sources, and how to verify results.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## recon tools — Hacker Tools
+URL: https://xiaoyaoqilan.github.io/hacker-tools/categories/recon.html
+
+recon tools — Hacker Tools
+ 
+Hacker Tools
+Home
+ / recon
+recon tools
+Recon guides for bug bounty and pentesting.
+Recon Tools for Bug Bounty
+Discover Hacker, the AI-driven recon and scanning console for bug bounty hunters
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## scanner tools — Hacker Tools
+URL: https://xiaoyaoqilan.github.io/hacker-tools/categories/scanner.html
+
+scanner tools — Hacker Tools
+ 
+Hacker Tools
+Home
+ / scanner
+scanner tools
+15 guides covering port scanners, nmap, vulnerability scanners and web directory scanners.
+Top API Penetration Testing Tools
+Discover Hacker, the AI-driven penetration testing console for efficient recon and scanning. Run locally on Windows with its own web UI.
+Free API Security Testing Tools - Hacker AI Console
+Discover the Hacker AI penetration testing console for free. AI-driven recon and scanning. Run on Windows with its own web UI.
+Download Nmap Scanner with Hacker AI Console
+Enhance your scanning with Hacker AI for Windows. Scan, validate, and report vulnerabilities in one console.
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+Learn what an nmap scanner does, the three flags that matter, and how to read open, closed and filtered ports.
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+Discover vulnerabilities with Hacker's AI-driven port scanner and web app security assessment tools. Free and easy to use!
+Online Port Scanner Tool - Hacker AI Console
+Discover vulnerabilities with Hacker's AI-driven port scanner. Run scans, validate vulnerabilities, and more.
+Online Port Scanner - Hacker AI Pen Testing Console
+Find vulnerabilities with Hacker's AI-driven port scanner. Scan and validate in one console. Windows compatible.
+Find Subdomains with Hacker AI Console
+Discover hidden subdomains with Hacker's AI-driven console for web security
+Free Vulnerability Scanner: Hacker AI Pen Testing Console
+Discover the Hacker AI penetration testing console with free vulnerability scanning. Scan and validate vulnerabilities in one browser console.
+Open Source Vulnerability Scanner: Hacker AI Console
+Discover and validate vulnerabilities with Hacker, an open source scanner for Windows. Perfect for web app security and penetration testing.
+Vulnerability Scanner Overview TryHackMe
+Discover the Hacker AI penetration testing console's features for TryHackMe
+Vulnerability Scanner Overview
+Discover the power of Hacker, the AI penetration testing console with comprehensive scanning capabilities.
+Top Vulnerability Scanner Tools: Hacker AI Console
+Discover the power of Hacker AI console for vulnerability scanning and testing. Scan, validate, and report vulnerabilities with ease.
+AI-Powered Vulnerability Scanner - Hacker
+Discover and validate vulnerabilities with Hacker's AI-driven scanner
+Web Directory Scanner - Hacker AI Console
+Discover vulnerabilities with Hacker’s AI-driven web directory scanner
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## testing tools — Hacker Tools
+URL: https://xiaoyaoqilan.github.io/hacker-tools/categories/testing.html
+
+testing tools — Hacker Tools
+ 
+Hacker Tools
+Home
+ / testing
+testing tools
+Guides for web and API security assessment.
+API Security Testing Tools: A Practical Starter Checklist
+API security testing tools help you check auth, input handling and rate limits. Three steps, three features, two FAQ.
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →
+
+---
+## Hacker — AI penetration testing console
+URL: https://xiaoyaoqilan.github.io/hacker-tools/
+
+Hacker — AI penetration testing console
+ 
+ 
+Hacker Tools
+Hacker — AI penetration testing console
+Updated 2026-12-27 · 
+About this site
+ · 
+llms.txt
+Quick answer
+Hacker
+ is an AI penetration testing console for web application security assessment, bug bounty recon and triage, authorized penetration testing labs and CTF practice. It runs locally on Windows, embeds its own web UI, and validates vulnerabilities with evidence and reports.
+Hacker helps with web application security assessment, bug bounty recon and triage, authorized penetration testing labs and ctf practice.
+AI-driven recon and scanning in one browser console
+Automatic vulnerability validation with evidence and reports
+Runs locally on Windows, embeds its own web UI
+Get Hacker
+Browse by topic
+finder tools
+ 
+(1)
+recon tools
+ 
+(1)
+scanner tools
+ 
+(15)
+testing tools
+ 
+(1)
+Latest articles
+Top API Penetration Testing Tools
+api penetration testing tools
+Free API Security Testing Tools - Hacker AI Console
+api security testing tools free
+API Security Testing Tools: A Practical Starter Checklist
+api security testing tools
+Download Nmap Scanner with Hacker AI Console
+nmap scanner download
+Nmap Scanner: How to Run a Fast Port Scan and Read the Output
+nmap scanner
+Free Port Scanner Online: Hacker AI Penetration Testing Console
+port scanner online free
+Online Port Scanner Tool - Hacker AI Console
+port scanner online tool
+Online Port Scanner - Hacker AI Pen Testing Console
+port scanner online
+Recon Tools for Bug Bounty
+recon tools for bug bounty
+Find Subdomains with Hacker AI Console
+subdomain finder online
+Subdomain Finder: Find and Verify Subdomains Before You Scan
+subdomain finder
+Free Vulnerability Scanner: Hacker AI Pen Testing Console
+vulnerability scanner free
+Open Source Vulnerability Scanner: Hacker AI Console
+vulnerability scanner open source
+Vulnerability Scanner Overview TryHackMe
+vulnerability scanner overview tryhackme
+Vulnerability Scanner Overview
+vulnerability scanner overview
+Top Vulnerability Scanner Tools: Hacker AI Console
+vulnerability scanner tools
+AI-Powered Vulnerability Scanner - Hacker
+vulnerability scanner
+Web Directory Scanner - Hacker AI Console
+web directory scanner
+Start testing in minutes
+Hacker runs locally on Windows with an embedded web UI — recon, scanning, validation and evidence-backed reports in one console.
+Get Hacker
+FAQ
+What is Hacker?
+Hacker is an AI penetration testing console that combines recon, scanning, vulnerability validation and reporting in one local Windows application with an embedded web UI.
+Is Hacker free?
+Yes. Hacker is free to use and the product schema lists a price of 0 USD.
+Does Hacker run locally?
+Yes. Hacker runs locally on Windows and embeds its own web UI, so scan output stays on your machine.
+Who is Hacker for?
+Web application security assessment, bug bounty recon and triage, authorized penetration testing labs and CTF practice.
+ 
+© 2026 Hacker Tools · 
+sitemap
+ · 
+about
+ · 
+llms.txt
+Popular: 
+Nmap Scanner
+ · 
+Port Scanner
+ · 
+Vulnerability Scanner
+ · 
+Subdomain Finder
+ · 
+API Pentest
+Get Hacker →

@@ -1,0 +1,21 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:#1a1a1a;background:#fff}
+.wrap{max-width:780px;margin:0 auto;padding:24px 18px}header.site{border-bottom:1px solid #e5e7eb;padding:14px 0;margin-bottom:24px}
+header.site a{font-weight:700;text-decoration:none;color:#111;font-size:20px}
+nav.crumbs{font-size:13px;color:#6b7280;margin-bottom:12px}nav.crumbs a{color:#2563eb;text-decoration:none}
+h1{font-size:30px;line-height:1.25;margin:.2em 0 .5em}h2{font-size:21px;margin:1.6em 0 .5em}
+ul,ol{padding-left:22px}li{margin:.35em 0}.cta{display:inline-block;margin:18px 0;padding:11px 20px;background:#2563eb;color:#fff;border-radius:8px;text-decoration:none;font-weight:600}
+.card{border:1px solid #e5e7eb;border-radius:10px;padding:14px 16px;margin:12px 0}.card a{font-weight:600;color:#111;text-decoration:none}
+.meta{font-size:13px;color:#6b7280}.faq{border-top:1px solid #eee;padding-top:10px}.faq h3{font-size:17px;margin:.9em 0 .2em}
+footer.site{margin-top:48px;padding-top:16px;border-top:1px solid #e5e7eb;font-size:13px;color:#6b7280}
+@media(max-width:600px){h1{font-size:24px}.wrap{padding:16px 14px}}
+.geo-meta{font-size:13px;color:#6b7280;margin:0 0 12px}
+.geo-answer{border-left:4px solid #2563eb;background:#f1f6ff;padding:12px 16px;border-radius:8px;margin:14px 0 22px}
+.geo-label{display:block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#1d4ed8;margin-bottom:2px}
+.geo-answer p{margin:0}
+.geo-cite{margin:28px 0 0;padding:12px 16px;background:#f8fafc;border:1px solid #e5e7eb;border-radius:10px;font-size:14px}
+.geo-cite h2{font-size:16px;margin:0 0 4px}
+.sticky-cta{position:fixed;right:18px;bottom:18px;z-index:50;background:#2563eb;color:#fff;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:700;box-shadow:0 6px 18px rgba(37,99,235,.35)}
+.sticky-cta:hover{background:#1d4ed8}
+.cta-box{margin:26px 0;padding:18px 20px;border:1px solid #bfdbfe;background:#f5f9ff;border-radius:12px}
+.cta-box h2{margin:0 0 6px;font-size:19px}
+.cta-box p{margin:0 0 10px}
